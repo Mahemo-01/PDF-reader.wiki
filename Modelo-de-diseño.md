@@ -77,15 +77,19 @@ write_file_pdf | Crea un nuevo (.pdf) con las palabras y sus repeticiones
 
 # VI. Definición de las Pantallas del Sistema
 ### Diagrama de Navegacion de pantallas:
+![Console](https://github.com/Mahemo-01/PDF-reader/assets/62686461/56ce0a10-d1c2-42ad-8d0a-ffbb38a70d95)
 ### Consola:
+![desconocido](https://github.com/Mahemo-01/PDF-reader/assets/62686461/82596a1c-ee89-47b9-a76e-958efcc33087)
 ### Objetivo de la Consola:
 Pantalla principal del sistema para poder ejecutar nuestro programa con el comando “pythonX main.py” esto en el directorio en donde se encuentra nuestro archivo. Tambien es usada para darle indicaciones al usuario.
 ### Finder (Explorador de archivos):
+![desconocido](https://github.com/Mahemo-01/PDF-reader/assets/62686461/37db8fc7-6fe1-4081-80a3-5125a482cf0f)
 ### Objetivo del finder:
 Esta pantalla del finder le permite seleccionar al usuario la ubicación de donde se encuentran los (.pdf). Solo permite seleccionar (.pdf) para evitar errores.
+<img width="542" alt="PDF Files ( pdf)" src="https://github.com/Mahemo-01/PDF-reader/assets/62686461/82943209-5a87-4898-8a99-99bce99d156e">
 ### Objetivo de finder[save as]:
 Esta pantalla del finder le permite seleccionar al usuario la ubicación de donde se quiere guardar los resultados de los dos (.pdf). Solo permite (.pdf) para evitar errores.
- 
+
 # VII. Definición de interfaces del sistema
 ## Interfaz - FileManager
 ### Objetivo:
